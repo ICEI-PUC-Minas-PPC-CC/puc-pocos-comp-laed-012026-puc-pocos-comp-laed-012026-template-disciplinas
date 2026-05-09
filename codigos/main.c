@@ -82,7 +82,7 @@ int main()
 
 	    default:
 		printf("\nEntrada invalida! tente novamente.\n\n");
-	}
+		}
 	
     } while ( opcao );
 
